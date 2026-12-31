@@ -33,6 +33,8 @@ Right document ranked first:
 | 100 held-back questions | 0.850 | 0.670 |
 | Typed without diacritics (70 of the 388) | 0.871 | 0.129 |
 
+If you add diacritics back with a ViT5 model first, e5-small gets 0.843 on the 388 questions and 0.771 on the 70 typed without diacritics. On Zalo's legal questions that setup beats VietBase. Details are in the [model card](https://huggingface.co/TyronNA96/vietbase-embedding-v1).
+
 These are the full-precision weights that `eval.py` loads. The chart above is the 34 MB INT8 file, so its numbers differ slightly.
 
 `data/queries.tsv` has 388 questions that were used during development. `data/queries_heldout.tsv` has 100 that were not. AI drafted the questions and I reviewed them (only the doubtful ones in the 100), so they are not real search logs. You can help fix that: try the [demo](https://huggingface.co/spaces/TyronNA96/vietbase-demo) and send in what you typed.
