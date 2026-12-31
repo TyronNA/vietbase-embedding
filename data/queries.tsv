@@ -1,0 +1,389 @@
+id	query	doc_id	style
+q001	cán bộ xã đã nghỉ được tăng lương hưu trợ cấp bao nhiêu	25074	standard
+q002	long an hỗ trợ kinh phí cho đơn vị thực hiện nhiệm vụ chi theo nq hđnd 2024	169769	mixed
+q003	cao bằng quy định quản lý giá năm 2024	172691	standard
+q004	bo quoc phong huong dan quan ly gia trong quan doi	114304	no_diacritics
+q005	phòng giao dịch bưu điện của LienVietPostBank hoạt động thế nào	99150	conversational
+q006	hoc phi truong cong lang son nam hoc 2017 2018 bao nhieu	124815	no_diacritics
+q007	bac ninh thay doi chuong trinh sua hoc duong the nao	61557	no_diacritics
+q008	đồng nai chọn nhà đầu tư dự án ppp trường hợp đặc biệt	188004	mixed
+q009	phê chuẩn quyết toán ngân sách tây ninh 2011	55111	standard
+q010	lap du toan do dac ban do thong tu lien tich 1987	79821	no_diacritics
+q011	tphcm phòng chống bão lụt năm 2008 chỉ thị gì	104212	abbreviation
+q012	nhiệm vụ kinh tế xã hội 6 tháng cuối năm 2000 tt huế	52023	abbreviation
+q013	bình định sửa quy định ban hành theo qđ 64/2020	150039	abbreviation
+q014	danh mục thiết bị dạy nghề hướng dẫn du lịch quản trị lữ hành	27902	standard
+q015	tính lệ phí trước bạ nhà cũ ở yên bái theo tỷ lệ chất lượng còn lại	80324	conversational
+q016	muon dan nhan tiet kiem nuoc cho san pham thi can dieu kien gi	140443	no_diacritics
+q017	thành lập ban chỉ đạo phòng chống lụt bão trung ương 1995	9595	standard
+q018	quy chế làm việc ubnd hà tĩnh	128126	abbreviation
+q019	quảng trị xét tuyển công chức viên chức sửa đổi 2009	40790	standard
+q020	đăng ký biện pháp bảo đảm sửa thông tư 08/2018 btp	145734	mixed
+q021	giao chỉ tiêu thu chi ngân sách tp hcm năm 2008	63220	abbreviation
+q022	quy che hoat dong so cong nghiep binh phuoc	71342	no_diacritics
+q023	long an bỏ hệ số điều chỉnh giá đất 2024	173051	standard
+q024	phối hợp giữa bql khu kinh tế cà mau với các sở	112078	abbreviation
+q025	cước chở hàng đường thủy quảng ngãi tính sao	55531	conversational
+q026	hỗ trợ tài chính cho sáng lập viên htx tây ninh	54923	abbreviation
+q027	thanh tra kinh doanh đa cấp đắk nông phối hợp ra sao	136729	conversational
+q028	tiet kiem dien tp hcm 1984	97014	no_diacritics
+q029	quy hoạch 1/500 cụm cn thực phẩm Hapro gia lâm	46616	mixed
+q030	trợ giá xe buýt đồng nai	83284	standard
+q031	le phi giay phep xay dung da nang 1997	56931	no_diacritics
+q032	hệ số điều chỉnh giá đất nông nghiệp phú thọ 2026	d2323ae0-5583-11f1-9fce-837e2ad41866	standard
+q033	phân cấp quản lý dự án hạ tầng vốn ngân sách hà nam 2005	38284	standard
+q034	khí tượng thủy văn biến đổi khí hậu bắc kạn quy chế phối hợp	125450	standard
+q035	cấp phép nhập khẩu thiết bị phát sóng theo nđ 187	43150	abbreviation
+q036	tỷ lệ chia thu ngân sách tỉnh với xã tây ninh 2026	184703	mixed
+q037	le phi cap so do tay ninh 2010	39991	mixed
+q038	khắc phục nắng hạn đầu năm 1998	7785	standard
+q039	cửa khẩu nhập phân bón	122163	standard
+q040	nâng lương trước hạn do thành tích xuất sắc thái bình	171498	standard
+C001	hải phòng chính sách thu hút nhân tài đến 2030	184691	standard
+C002	muc chi dieu tra thong ke binh duong 2019	137514	no_diacritics
+C003	nghệ an ra quân làm thuỷ lợi tháng 10 năm 2012	49751	standard
+C004	chương trình huấn luyện công an xã bca 2009	121786	abbreviation
+C005	chống bán phá giá phòng vệ thương mại thông tư bộ công thương 2019	139660	mixed
+C006	an toàn thông tin trong cơ quan nhà nước tỉnh brvt	130988	abbreviation
+C007	dak lak ra soat van ban cua hdnd	72864	no_diacritics
+C008	quy chế tiếp công dân hải phòng	107073	standard
+C009	tiền tổ chức đám tang cho cán bộ công chức lạng sơn	114339	conversational
+C010	cách xác định giá rừng nghị định 2007	14435	standard
+C011	gia gui xe may o to quang ninh 2013 bao nhieu	78869	no_diacritics
+C012	hướng dẫn áp dụng các điều 139 193 194 bộ luật hình sự 1999	26862	standard
+C013	chuc nang nhiem vu so cong thuong hue 2024	170825	no_diacritics
+C014	kinh phí khuyến công thái nguyên mức chi	146390	standard
+C015	xử lý vật chứng tài sản tạm giữ thông tư btp 2026	dde653a0-7075-11f1-86ff-477d0c1d0ad9	abbreviation
+C016	thành lập phòng xây dựng quận 3 năm 1978	98140	standard
+C017	biểu thuế xuất khẩu nhập khẩu năm 1994 hướng dẫn qđ 280	56709	mixed
+C018	tập huấn diễn tập dân quân tự vệ bqp 2016	96467	abbreviation
+C019	hướng dẫn qđ 254/2006 của thủ tướng thông tư liên tịch 6 bộ	39748	mixed
+C020	son la thanh lap ban quan ly du an 661	86451	no_diacritics
+C021	ưu đãi cho nhà đầu tư vào hưng yên 2003	64659	standard
+C022	phân cấp quản lý di tích danh thắng cao bằng 2008	52398	standard
+C023	chỉ tiêu kế hoạch 1996 cho dự án 327 và 773 tphcm	98199	abbreviation
+C024	xã đức xuân chuyển quỹ xây dựng cơ sở hạ tầng sang thu tiền mặt	43769	mixed
+C025	hà nội mức chi phổ biến giáo dục pháp luật hòa giải cơ sở 2024	172561	standard
+C026	hue co quan nao quan ly gia 2024	170172	no_diacritics
+C027	vé tham quan núi bà đen tây ninh bao nhiêu	118215	conversational
+C028	đồng tháp sửa nq 79/2021 của hđnd	160891	abbreviation
+C029	vinh long quy che kiem tra ra soat van ban qppl	87195	mixed
+C030	màu cờ hiệu phù hiệu tàu xe của bộ đội biên phòng	163718	standard
+C031	thành lập ban quản lý khu chế xuất tp hcm 1996	9040	mixed
+C032	lào cai sửa chức năng nhiệm vụ sở công thương 2019	137955	standard
+C033	tram thu phi duong 319 dong nai	101415	no_diacritics
+C034	quy chế phòng y tế quận 5	90502	standard
+C035	hà nam phân cấp cấp phép xây dựng quy hoạch	39117	standard
+C036	thành lập phường phú tài xuân an hàm tiến phan thiết	22975	mixed
+C037	đóng góp quỹ quốc phòng an ninh đắk nông mức bao nhiêu	75969	conversational
+C038	quy trinh kiem dich y te bien gioi byt 2004	182000	no_diacritics
+C039	quảng ninh hỗ trợ học phí con người có công học trường ngoài công lập	78867	conversational
+C040	cao bằng sửa quy định dự án quy mô nhỏ kỹ thuật không phức tạp 2025	185912	standard
+C041	bạc liêu được xây công trình trên đất nông nghiệp bao nhiêu m2	171453	conversational
+C042	ninh thuan phi tham dinh cap phep khai thac nuoc ngam 2015	101319	no_diacritics
+C043	đồng hồ xăng dầu khi bán nhiên liệu cho phương tiện	22744	standard
+C044	don gia boi thuong gpmb tp vinh cua lo 2004	66593	abbreviation
+C045	hậu giang sửa qđ 14/2010	54200	abbreviation
+C046	lập hồ sơ mời thầu mua sắm hàng hóa thông tư 2010	25015	standard
+C047	thái bình một cửa liên thông đầu tư	46990	mixed
+C048	dinh muc xang dau xe o to cong hoa binh 2024	169439	no_diacritics
+C049	kiên giang sửa đề án phát triển nguồn nhân lực đến 2020	129197	standard
+C050	quy chế tặng kỷ niệm chương vì sự nghiệp thanh tra	17461	standard
+C051	quản lý nghĩa trang mộ liệt sĩ cao bằng	186095	conversational
+C052	triển khai luật đất đai 2003 chỉ thị thủ tướng	20641	standard
+C053	btc sửa tt 28/2018 năm 2024	169835	abbreviation
+C054	quy chế cho vay vốn ủy thác ngân hàng phát triển vn	40587	abbreviation
+C055	tieu chuan san bong ro thiet bi tap huan nhan vien	132409	no_diacritics
+C056	check số liệu dự toán ngân sách nhà nước 2008 đã công bố	107706	mixed
+C057	giá dịch vụ cảng biển bình thuận 2018	131962	standard
+C058	nghị định chống bán phá giá hàng nhập khẩu 2005	18038	standard
+C059	cho vay ngoại tệ người cư trú thông tư nhnn 2015	93807	abbreviation
+C060	quảng nam phân bổ dự toán thu chi ngân sách năm 2013	51262	mixed
+C061	chế độ báo cáo định kỳ lĩnh vực đường bộ sửa 2020	145902	standard
+C062	gia lai tăng cường quản lý ngân sách xã 2000	70217	mixed
+C063	ubdt huong dan muc ho tro tro giup phap ly theo qd 112	11626	mixed
+C064	thanh hóa quà tết và 27/7 tặng ai bao nhiêu tiền	a8a65f50-6864-11f1-91af-35141e44f92e	conversational
+C065	sơn la sửa nq 75/2018 mức hỗ trợ	138545	abbreviation
+C066	bộ nn bãi bỏ văn bản qppl	132222	abbreviation
+C067	tạo quỹ đất sạch thu hút đầu tư bến tre	151848	standard
+C068	bai bo van ban boi thuong nha nuoc bo tu phap 2018	130054	no_diacritics
+C069	sửa nđ 117/2011 năm 2015	86485	abbreviation
+C070	cấp phát cho vay ưu đãi vốn đầu tư tại bộ tài chính 1994	10229	mixed
+C071	bà rịa vũng tàu phong trào thi đua nhân điển hình tiên tiến 2004	120556	standard
+C072	trung tâm đổi mới sáng tạo hưng yên chức năng nhiệm vụ	181739	standard
+C073	xe ba gác xe lôi chở khách đồng tháp quy định	159690	conversational
+C074	phi moi truong nuoc thai cong nghiep an giang phan cap	121942	no_diacritics
+C075	chức năng nhiệm vụ báo bưu điện việt nam	19165	standard
+C076	sửa tt 04/2009 bộ lđtbxh năm 2009	23712	abbreviation
+C077	cách phòng trừ bệnh lùn sọc đen trên lúa	25717	conversational
+C078	quy hoach khu du lich thac phu cuong chu se	69456	no_diacritics
+C079	gia lai mức chi thăm hỏi chúc mừng của mttq 2024	168404	abbreviation
+C080	thủ tướng tặng bằng khen năm 2008 qđ 90	87650	mixed
+C081	long an phân bổ vốn đầu tư công nguyên tắc tiêu chí 2024	174004	standard
+C082	tuyên quang sửa qđ 47/2022 năm 2024	170031	abbreviation
+C083	bao cao dinh ky linh vuc hang hai sua 2020	145884	no_diacritics
+C084	định mức phân bổ chi thường xuyên ngân sách huế 2011	79635	mixed
+C085	lệ phí đăng ký kinh doanh bình thuận 2015 quản lý sử dụng	84509	standard
+C086	thủ tục lập công ty tư nhân tphcm năm 1989	97396	abbreviation
+C087	vé vào bảo tàng di tích bình phước 2025 giá bao nhiêu	178208	conversational
+C088	đà nẵng bãi bỏ qđ 25/2007	138090	abbreviation
+C089	he so dieu chinh tien luong trong don gia kon tum 2025	178643	no_diacritics
+C090	hành lang bảo vệ đê cấp 4 cấp 5 thái bình	103301	mixed
+C091	quảng trị quy chế bảo vệ di tích đã xếp hạng 2025	178741	standard
+C092	an toàn giao thông trong đơn vị ngành tài chính chỉ thị 2001	109226	mixed
+C093	hue bai bo van ban qppl cua ubnd	146911	no_diacritics
+C094	cơ chế tài chính bảo hiểm xã hội thất nghiệp y tế thông tư btc	c55da810-6b93-11f1-ae50-93204d3d31ff	abbreviation
+C095	ai được quyết mua sắm tài sản đề tài khoa học bạc liêu	173094	conversational
+C096	gia thoc thu thue dat nong nghiep ca mau 2021	147935	no_diacritics
+C097	tiền ăn hàng tháng cho người được nuôi dưỡng xã hội ở huế	51720	conversational
+C098	chương trình giám sát hđnd bình phước năm 2009	69971	abbreviation
+C099	điều chỉnh quy hoạch sử dụng đất hà nam đến 2010	14226	standard
+C100	huế tập trung người lang thang xin ăn vào nuôi dưỡng	80900	mixed
+C101	hỗ trợ nhân viên y tế làm ở trung tâm y tế cần giờ	127674	conversational
+C102	thu tien bao ve dat trong lua ben tre	121213	no_diacritics
+C103	bình phước bỏ qđ 40/2012 và 58/2013	131807	abbreviation
+C104	an giang vốn ủy thác tín dụng chính sách 2026	46d023e0-64b5-11f1-958f-eb715bcd47c9	standard
+C105	quy chế đưa lao động sang nhật tu nghiệp 2001	22977	mixed
+C106	sửa nghị định bảo tồn thiên nhiên đa dạng sinh học	186739	standard
+C107	ho so cong nhan nguoi huong chinh sach nhu thuong binh 1999	180809	no_diacritics
+C108	điện biên sửa quy định bồi thường hỗ trợ tái định cư 2023	162609	standard
+C109	yêu cầu kỹ thuật thiết kế mẫu tàu cá	53421	standard
+C110	sửa qđ 58/ttg về y tế cơ sở năm 1995	9972	abbreviation
+C111	lâm đồng hỗ trợ đất cho đồng bào dân tộc thiểu số 2025	185622	mixed
+C112	phi ben bai xe cho hang ra vao cua khau cao bang	51968	no_diacritics
+C113	mẫu hồ sơ thẩm định lựa chọn nhà đầu tư ppp tt 142/2025	4c873710-5b05-11f1-a0a1-59718bf4ad7f	abbreviation
+C114	nhnn sửa quy định quản lý ngoại hối 2026	f8507fa0-84dd-11f1-aa32-11bb42dac515	abbreviation
+C115	thi đua khen thưởng ngành kế hoạch đầu tư 2012	27861	standard
+C116	quy che khuyen cong yen bai 2011	63956	no_diacritics
+C117	bồi thường thu hồi đất kiên giang	76373	mixed
+C118	cà mau bổ sung nq 14/2022 của hđnd	162700	abbreviation
+C119	huế ủy quyền thẩm định báo cáo đánh giá tác động môi trường	45534	mixed
+C120	bảo vệ rừng đắk lắk giai đoạn 2011 2015	58196	standard
+C121	quy chuẩn biển báo đường bộ	143468	conversational
+C122	ky niem chuong nganh ke hoach dau tu xet tang	23731	no_diacritics
+C123	chức năng nhiệm vụ ủy ban chứng khoán nhà nước 2003	20463	standard
+C124	phụ cấp tiền trang phục cán bộ đi công tác học tập ngắn hạn 1983	78627	mixed
+C125	sửa quy chế tuyển sinh thcs thpt 2001	23484	abbreviation
+C126	quảng bình kéo dài chính sách dùng con em tốt nghiệp đại học	95661	mixed
+C127	hoa hồng bảo hiểm thông tư 1996	8831	standard
+C128	he so dieu chinh gia dat dak lak 2015	67920	no_diacritics
+C129	đắk lắk chuyển chứng thực từ ubnd xã sang văn phòng công chứng	4eb57610-8183-11f1-955b-11f7b1d75b6a	abbreviation
+C130	trung tâm kiểm dịch y tế quốc tế chức năng nhiệm vụ byt 2003	19093	abbreviation
+C131	tuyên quang tiêu chí đấu thầu chọn nhà đầu tư dự án dùng đất	172443	mixed
+C132	lâm trường bù gia mập chuyển thành ban quản lý rừng phòng hộ	80460	standard
+C133	dich vu buu chinh cong ich	12681	no_diacritics
+C134	quảng bình chăm sóc thương binh liệt sĩ dịp 27/7 năm 2005	73497	mixed
+C135	chi cục nông nghiệp đà nẵng chức năng nhiệm vụ	162724	standard
+C136	hoc phi truong cong lap binh phuoc 2002	71385	no_diacritics
+C137	giá giữ xe trà vinh 2012	75586	conversational
+C138	kế hoạch đầu tư công thanh hóa năm 2016	100170	standard
+C139	phí môi trường khai thác khoáng sản quảng ngãi 2010	59725	mixed
+C140	ban quản lý dự án oda chức năng cơ cấu tổ chức	14005	mixed
+C141	byt phân cấp thủ tục bổ sung kỹ thuật đặc biệt 2026	69447280-4536-11f1-8fda-672495d96b9d	abbreviation
+C142	cà mau bổ sung hệ số điều chỉnh giá đất 2021 vào qđ 31/2020	151799	abbreviation
+C143	so nong nghiep lam dong chuc nang nhiem vu 2016	112059	no_diacritics
+C144	điều kiện thành lập văn phòng công chứng ở đà nẵng	143770	conversational
+C145	học phí trường nghề điện biên miễn giảm năm học 2012-2013	33772	mixed
+C146	chứng nhận hợp quy sản phẩm cntt viễn thông	11977	abbreviation
+C147	tiền giang ưu đãi đầu tư nước sạch nông thôn	55996	standard
+C148	hướng dẫn qđ 219/qđ-ttg tuyên truyền dân tộc tôn giáo bộ tttt 2019	147158	abbreviation
+C149	cay cam trong tren duong pho phu tho	99747	no_diacritics
+C150	tiền sử dụng khu vực biển đồng tháp	185720	standard
+L001	Hậu Giang người nghèo được trợ giúp pháp lý năm 2011 thế nào	53677	conversational
+L002	Yên Bái năm 2017 công tác phí với tiền hội nghị tính sao	124519	conversational
+L003	định mức sinh hoạt văn nghệ trong công an năm 2009	144857	standard
+L004	phi tham dinh an ninh cang bien va so ly lich tau 2005	18204	no_diacritics
+L005	đề tài nghiên cứu ở trường đại học Bộ GDĐT	17914	abbreviation
+L006	nhà dân Bình Dương cần tiêu chí chống bão lũ năm 2023	159671	standard
+L007	Tây Ninh kế hoạch xây nhà ở xã hội đến 2015	82041	standard
+L008	Quảng Bình sắp xếp doanh nghiệp nhà nước của tỉnh giai đoạn 2007 2010	87382	standard
+L009	Nghệ An tiêm phòng trâu bò gà vịt năm 1998 ra sao	5075	conversational
+L010	chuyen BHYT sang bao hiem xa hoi nam 2002	109238	no_diacritics
+L011	chương trình y tế cộng đồng về thương tích năm 2008	24266	standard
+L012	tp hcm quy chế quản lý nhà làm việc cơ quan hành chính 1995	98167	abbreviation
+L013	giá khám chữa bệnh trong nghị quyết Vĩnh Long sửa năm 2012	87387	standard
+L014	hòa giải tranh chấp lao động ở cơ sở hướng dẫn năm 2007	30574	standard
+L015	Tây Ninh hỗ trợ viện phí cho người nghèo giai đoạn 2024-2028	169095	standard
+L016	vợ con sĩ quan quân đội khám chữa bệnh bảo hiểm ra sao 2003	125229	standard
+L017	Phú Yên ai được giao quản lý dự án đầu tư xây dựng năm 2021	149547	standard
+L018	lao động xuất khẩu phải trả lại tiền môi giới cho công ty bao nhiêu	23992	standard
+L019	chỉ thị tiết kiệm chống lãng phí cả nước năm 2010	84853	standard
+L020	Hà Nội xử lý công văn số trên hệ thống nhà nước	88308	standard
+L021	xin phép làm việc gì gần đê phải thẩm định	26666	standard
+L022	Khánh Hòa chi tiền cho việc làm và kiểm tra văn bản tỉnh	105830	standard
+L023	giá thuê nhà công vụ Bến Tre năm 2014	96952	standard
+L024	Hạn mức đất thổ cư Hà Nam khi nhà có ao vườn	43766	standard
+L025	Bắc Ninh tỉnh với xã chia ngân sách giai đoạn 2017-2020	117960	standard
+L026	Thái Nguyên quy trình đưa văn bản tỉnh lên cơ sở dữ liệu pháp luật 2016	116428	standard
+L027	mẫu D hàng Việt muốn giảm thuế trong ASEAN cần điều chỉnh gì 2006	15892	standard
+L028	cơ sở sản xuất thiếu tiền quay vòng được cấp bù ra sao năm 1987	79879	standard
+L029	Long An thu tiền bảo vệ đất lúa rồi phân bổ thế nào	117258	standard
+L030	quy định đánh bắt thủy sản ở đầm phá Thừa Thiên Huế năm 2016	117418	standard
+L031	Sơn La đơn giá bảo dưỡng đường bộ năm 2015	96263	standard
+L033	Huế giao cấp nào duyệt bản vẽ quy hoạch công trình 2010	47873	standard
+L034	chi cục thú y Lai Châu có nhiệm vụ quyền hạn gì năm 2011	72620	standard
+L035	danh mục trang bị quân đội dân quân tự vệ phòng thủ dân sự	25254	standard
+L036	ban quản lý Lăng Bác gồm những đơn vị nào theo nghị định	137227	standard
+L037	Đồng Nai thu phí lấy tài liệu đất đai sửa bảng mức năm 2015	97979	standard
+L038	quy hoạch đổi cây trồng nông lâm thủy sản cả nước tầm nhìn 2020	18161	standard
+L039	mở quán cà phê nhạc ở Bà Rịa Vũng Tàu cần theo quy định 1999	116755	standard
+L040	quân đội công an lấy mẫu thuốc hướng thần nhập khẩu năm 2009	12075	standard
+L041	chế độ cho người làm cơ yếu nghỉ hưu hoặc chuyển ngành năm 2004	20647	standard
+L042	hội chợ Quang Trung dịp 30 tháng 4 năm 1991 tổ chức thế nào	98047	conversational
+L043	đền bù đất tỉnh thêm trường hợp nào vào quyết định 1467 năm 2012	100429	standard
+L044	thuế nhập khẩu linh kiện màn hình phẳng mã 8529.90.94 năm 2011	26763	standard
+L045	nhà đầu tư ngoại cãi nhau với cơ quan Việt Nam giải quyết sao 2020	141707	standard
+L046	đào tạo giáo viên quốc phòng cho trường cấp 3 trung cấp năm 2002	22024	standard
+L047	bảo hiểm y tế trả tiền tập vật lý trị liệu ban ngày không	115650	standard
+L048	Bắc Giang bỏ quyết định về thủ tục một cửa cấp huyện xã năm 2018	132552	standard
+L049	ứng dụng công nghệ thông tin cho tài nguyên môi trường mục tiêu 2020	19134	standard
+L050	Bắc Kạn giảm miễn phí lệ phí theo nghị quyết 02/2025 sửa đổi	178686	standard
+L051	Nhơn Hội bồi thường nhà cửa khi Nhà nước lấy đất năm 2012	100601	standard
+L052	Lào Cai thi đua chăm sóc sức khỏe với dân số giai đoạn 2021 2025	148384	standard
+L053	trung tâm công báo Tây Ninh làm nhiệm vụ gì năm 2006	57621	standard
+L054	Phú Thọ sửa chức năng Sở Nông nghiệp theo quyết định 2022	152788	standard
+L055	học phí trường nghề và đại học công lập Quảng Bình 2011	85958	standard
+L056	người ngoại quốc đi làm ở Lào Cai đóng tiền xin giấy phép	119443	standard
+L057	quận 5 bãi bỏ văn bản không còn phù hợp	90036	standard
+L058	hải quan hàng chuyển cửa khẩu xuất nhập khẩu thủ tục 2003	19864	standard
+L059	doanh nghiệp nhà nước làm ăn lỗ bị giám sát sao theo quy định	13155	standard
+L060	Bình Thuận giám sát nhà thầu làm công trình có đạt không	84785	standard
+L061	ngành giáo dục phòng chống hiv aids theo chỉ thị	113755	standard
+L062	đấu thầu thuốc bệnh viện công sửa thông tư 15	160131	standard
+L063	cuoc bau cu dai bieu quoc hoi khoa 12 chi thi 2007	52216	no_diacritics
+L064	kế hoạch sử dụng đất quận Thủ Đức năm 2002 tra quyết định nào	99163	conversational
+L065	Ninh Thuận thu chi tiền dịch vụ môi trường rừng làm hồ sơ thế nào	117588	conversational
+L066	tỷ lệ chia tiền trước bạ với xổ số kiến thiết điều chỉnh	80264	standard
+L067	Bình Phước học phí cấp 3 bán công năm 1998 bao nhiêu	70830	conversational
+L068	ruou kinh doanh ai duoc phep quan ly theo huong dan 1956	75509	no_diacritics
+L069	phí qua cầu Phú Cường năm 2007 mấy tiền	54221	standard
+L070	cộng tác viên dân số Bình Dương được mua BHYT 2016-2020	81693	abbreviation
+L071	Lào Cai chi phí xây dựng văn bản pháp luật năm 2017	124254	standard
+L072	Cà Mau mức tiền tập huấn cho công chức viên chức 2026	3ae56030-5115-11f1-8642-8321d04feb7f	standard
+L073	vụ chính sách thuế thuộc bộ tài chính có nhiệm vụ gì năm 2003	84081	standard
+L074	mua nhà công ở Bà Rịa Vũng Tàu được công nhận mấy mét đất 2005	45255	standard
+L075	Bắc Giang mức thu phí lệ phí năm 2016	117290	standard
+L076	Quảng Ninh bảng giá đất áp dụng 2020 đến 2024 sửa năm 2020	142046	standard
+L077	Hà Nội xin giấy phép xây nhà quy định chi tiết	112114	standard
+L078	đấu giá tài sản chọn công ty tổ chức theo tiêu chí nào 2022	153238	standard
+L079	Hà Giang đầu tư vùng núi giáp biên gồm 33 xã theo kế hoạch 1998	5494	standard
+L080	rừng cả nước điều tra theo dõi giai đoạn 1996-2000 và 2001-2005	22861	standard
+L081	Lạng Sơn ai được chọn tên đường với nhà văn hóa công cộng 2022	158662	standard
+L082	Đà Nẵng mức nghèo xét theo thiếu dịch vụ 2022-2025	151892	standard
+L083	Phú Yên nghiệm thu nhiệm vụ khoa học cấp tỉnh dùng ngân sách năm 2015	100031	standard
+L084	tiền khách gửi ngân hàng được quỹ bảo vệ quản lý sao	45808	standard
+L085	quy hoạch du lịch Đà Nẵng giai đoạn 2001 2010 điều chỉnh	57977	standard
+L086	Quảng Bình phong trào xây dựng đời sống văn hóa khu dân cư 2011	85878	standard
+L087	biểu giá bán lẻ điện mới áp dụng thế nào quyết định 2025	178018	standard
+L088	Kon Tum bãi đỗ xe được quản lý ra sao theo quy định	148897	standard
+L089	Hà Giang sửa các mức thu chi nào trong nghị quyết 2011	53412	standard
+L090	Hà Tĩnh ai phụ trách quan trắc mưa lũ theo quy định	184676	standard
+L091	thủy điện Đại Ninh được duyệt xây ở đâu và khi nào 1996	9332	standard
+L092	Lào Cai hỗ trợ ngành giáo dục bổ sung chính sách đặc thù năm 2022	157855	standard
+L093	ai lo tiền nhà cho dân phải dời chỗ ở ở Hậu Giang 2025	176536	standard
+L094	Lai Châu chuyển dân khỏi lòng hồ nhà máy thủy điện thế nào	72697	conversational
+L095	Tòa án quyết định đưa người vi phạm đi giáo dưỡng	118076	standard
+L096	Bình Phước dự toán ngân sách tỉnh năm 2007	61813	standard
+L097	Cần Thơ thu bao nhiêu tiền cấp thẻ đi làm cho người ngoại quốc 2007	41763	standard
+L098	Hà Giang giá tính thuế đá cát với gỗ rừng trồng 2016	99869	standard
+L099	rau an toan san xuat va chung nhan quy dinh	14519	no_diacritics
+L100	phòng chống bão lụt tìm kiếm cứu nạn ngành y tế 2007	13846	standard
+L101	Huế thu phí xét hồ sơ câu lạc bộ thể thao năm 2024	171911	standard
+L102	Huế thưởng VĐV và HLV giành huy chương trong nước 2018	132012	abbreviation
+L103	Đồng Tháp cấp kinh phí sáng tác cho nghệ sĩ nghiệp dư 2026	646bbfa0-80f2-11f1-80c1-45a4aa9f35da	standard
+L104	Tiền Giang cấp nào chi tiền hoạt động tài nguyên môi trường năm 2018	133110	standard
+L105	Ban Dân tộc Bắc Giang có chức năng nhiệm vụ gì 2015	81918	standard
+L106	Ninh Thuận kinh doanh thuốc thú y cần điều kiện gì 2014	58645	standard
+L107	Đền Hùng vùng di tích xin phép xây dựng theo quy định nào 2008	92436	standard
+L108	Quảng Nam phụ cấp bảo vệ dân phố thay đổi theo nghị quyết	51099	standard
+L109	thuế nhập hàng mua nước ngoài căn cứ số tiền nào điều chỉnh năm 1999	6711	standard
+L110	quản lý giống cây trồng theo nghị định 07 hướng dẫn năm 1997	8691	standard
+L111	Phú Thọ chọn cá nhân nào nhận giải nghiên cứu Hùng Vương	94003	standard
+L112	quỹ vốn phát triển của tỉnh làm việc theo quy định nào 2021	151090	standard
+L113	chỉ đạo kinh tế chống trộm hàng và buôn bán lậu năm 1974	77928	standard
+L114	tp hcm chỉ thị bài trừ mại dâm năm 1993	99350	abbreviation
+L115	cán bộ nhà nước được lắp điện thoại ở nhà theo quy định 1995 không	108113	conversational
+L116	hạn ngạch xuất khẩu dệt may sang Mỹ năm 2005 bổ sung hướng dẫn gì	15975	conversational
+L117	An Giang giá tính thuế tài nguyên năm 2018	138380	standard
+L118	đơn vị quản lý khu chế xuất có quyền gì theo hướng dẫn	146763	standard
+L119	Đắk Lắk chia cụm khối thi đua chấm điểm khen thưởng	63135	standard
+L120	Long An chuyển đất rừng sang mục đích khác phải trả tiền trồng rừng thay thế bao nhiêu 2021	148400	standard
+L121	Bình Định chia nguồn thu chi ngân sách giai đoạn 2022-2025 sửa năm 2024	169353	standard
+L122	Đắk Lắk giữ cảnh quan điểm du lịch theo quy định nào 2010	66735	standard
+L123	Bắc Ninh xét đề tài đổi mới sáng tạo dùng tiền tỉnh	488ba7b0-74e9-11f1-a5c2-9f8c9b9c6450	standard
+L124	Sở Xây dựng Huế phụ trách những việc gì theo quy định 2025	182975	standard
+L125	đội khảo sát địa chất làm xong đúng hạn có thưởng không 1987	79885	standard
+L126	Hà Tĩnh xử lý sao khi công chức lơ là kỷ cương cơ quan 2017	128121	standard
+L127	Hậu Giang sửa khoản phí lệ phí nào và tỷ lệ trích lại năm 2012	53914	standard
+L128	Nghệ An làm đường công trình vùng sâu vùng xa vốn khó khăn năm 1999	5012	standard
+L129	Bến Tre chốt sổ công nợ đợt hai theo chỉ thị nào năm 1992	104577	standard
+L130	thủ tục hải quan hàng gia công cho thương nhân nước ngoài 2004	18585	standard
+L131	Tuyên Quang kiểm tra nhà thầu và sửa công trình theo quy định 2025	182696	standard
+L132	Sở Y tế Cà Mau chức năng quyền hạn cơ cấu năm 2008	78150	standard
+L133	ai tiếp nhận tiền cho vay tạo việc làm của kho bạc năm 2003	21841	standard
+L134	mở mỏ và làm quặng ở Thái Nguyên cần giấy tờ gì 2008	75551	standard
+L135	quy chế của các tổng công ty nhà nước theo nghị định 27 năm 1989	2274	standard
+L136	Bình Định dự án sản xuất được ngân sách hỗ trợ bao nhiêu 2023	162776	standard
+L137	Phú Thọ mở công ty, thuế và công an phối hợp đăng ký	40660	standard
+L138	định mức làm bản đồ nhiệt biển từ ảnh vệ tinh quang học 2022	156660	standard
+L139	nhà ở nghị định 99 được sửa điều gì theo nghị định 30 năm 2021	156831	standard
+L140	cán bộ về xã xa ở Nghệ An được trợ cấp công tác gì 2003	58483	standard
+L141	Bình Định ưu đãi công trình cấp nước sạch ở nông thôn	130223	standard
+L142	Vĩnh Long bãi bỏ văn bản nào của UBND tỉnh năm 2024	166496	abbreviation
+L143	Cần Thơ hỗ trợ doanh nghiệp làm chip và linh kiện điện tử sao	afd74150-7b3c-11f1-ba48-d72071b28101	standard
+L144	ai cấp giấy được hưởng ưu đãi cho dự án Chu Lai năm 2004	20048	standard
+L145	chính sách giảm tiền trường theo nghị định 238	183688	standard
+L146	phí sạp chợ ở Gia Lai năm 2004 ai thu	69478	standard
+L147	Bà Rịa Vũng Tàu bảng giá đất 2015-2019 điều chỉnh theo quyết định 2017	127584	standard
+L148	ngân hàng hướng dẫn ai mua công trái bằng đô la năm 2003	101831	standard
+L149	Hà Nội dựng cột phát sóng điện thoại xin giấy phép năm 2017	121156	standard
+L201	le phi cap giay phep hanh nghe xay dung 1994	107693	no_diacritics
+L202	binh phuoc bo phu cap thu y xa tuyen dung	61500	no_diacritics
+L203	noi cong bo thong tin do bi ke bien o dau	11695	no_diacritics
+L204	bac lieu cach cac so nganh xac dinh gia dat nam 2022	157175	no_diacritics
+L205	quy chuan acquy xe may dien ban hanh	139147	no_diacritics
+L206	quan ly chuong trinh khoa hoc trong diem nha nuoc nam 1982	3857	no_diacritics
+L207	ba ria vung tau ai duoc quan ly tai san cong cap tinh	136592	no_diacritics
+L208	nam dinh le phi lam cmnd va dang ky cu tru nam 2008	48339	no_diacritics
+L209	long an bo cach phoi hop thu tuc dat dai nam 2020	142547	no_diacritics
+L210	thu tuc cap lai chung chi su dung vu khi bo cong an	122189	no_diacritics
+L211	lai chau gioi han mat do chan nuoi den nam 2030	143865	no_diacritics
+L212	tay ninh sua quy che nha van hoa xa ap dung nam 2014	83402	no_diacritics
+L213	lang son quy hoach mo cat da xay dung den 2030	112970	no_diacritics
+L214	quang nam ho tro sua nha cho nguoi co cong nam 1998	41344	no_diacritics
+L215	quang nam dieu kien len do thi loai bon dien ban	50915	no_diacritics
+L216	can tho dau moi moi truong thuoc so tai nguyen nam 2008	83654	no_diacritics
+L217	binh phuoc thanh toan von cong dong lam cong trinh	174066	no_diacritics
+L218	quy dinh khoang cach an toan xe co gioi tren duong bo	17516	no_diacritics
+L219	binh phuoc bai bo mot loat quyet dinh cu	61963	no_diacritics
+L220	bac giang phu cap can bo khong chuyen trach xa thon nam 2019	139756	no_diacritics
+L221	xin cap phep bao dien tu can dieu kien gi	26919	no_diacritics
+L222	co quan nao nghien cuu chuyen sau ve thuy san nam 2004	18577	no_diacritics
+L223	hung yen quyet toan ngan sach nam 2015	118513	no_diacritics
+L224	lang son quy hoach truong cap ba den nam 2020	77775	no_diacritics
+L225	thua thien hue bang gia dat ap dung nam 2012	51065	no_diacritics
+L226	phu tho ho tro can bo xa sau sap xep don vi nam 2019	140364	no_diacritics
+L227	thai nguyen phi moi truong khai thac khoang san 2008	75527	no_diacritics
+L228	ha tinh gia dich vu cang ca nha nuoc dau tu nam 2017	121601	no_diacritics
+L229	vay von uu dai nha nuoc theo huong dan lien bo tc 1990	80361	abbreviation
+L230	quang binh chi thi phong chong dich nam 2003	74025	no_diacritics
+L231	qđ sửa quy hoạch ngành vật liệu xây dựng vn đến 2010	19361	abbreviation
+L232	chăm sóc hàng cây đường phố theo hướng dẫn bộ xd 2005	16686	abbreviation
+L233	quyết định tổ chức bộ máy bộ nội vụ năm 1961	30942	standard
+L234	nghệ an quy hoạch điện lực tỉnh giai đoạn 2006 2015	66564	standard
+L235	bắc giang sửa nq phí lệ phí năm 2007	54018	abbreviation
+L236	phụ cấp lực lượng tự vệ dự bị theo hướng dẫn liên bộ 1989	2241	standard
+L237	quy trình thẩm định dự án cnc tp hcm	51800	abbreviation
+L238	nđ xử phạt vi phạm quản lý bảo vệ rừng năm 2002	22681	abbreviation
+L239	thủ đức tách tổ dân phố mới theo qđ nào	116106	abbreviation
+L240	BRVT thuê mặt nước nuôi thủy sản lồng bè	82108	abbreviation
+L241	đồng tháp định mức lập dự toán nhiệm vụ khcn 2023	164756	abbreviation
+L242	phú thọ hỗ trợ dn nhỏ đổi mới máy móc công nghệ	94321	abbreviation
+L243	yên bái hộ nghèo dân tộc được tính đất sản xuất thế nào	104379	standard
+L244	cho vay tiêu dùng cty tài chính sửa đổi tt 43 năm 2019	138984	abbreviation
+L245	nghị quyết trung ương về văn hóa phát triển bền vững 2003	56714	standard
+L246	dn giày An Lạc đổi mô hình sở hữu năm 2004	18612	abbreviation
+L247	cấp hàm sĩ quan công an nhân dân theo nghị định 2007	14395	standard
+L248	bạc liêu định mức học nghề ngắn hạn sơ cấp năm 2024	174436	standard
+L249	bình định bãi quyết định phối hợp pccc môi trường	165282	standard
+L250	đà nẵng xe trung chuyển khách được chạy khu vực nào 2021	150173	standard
