@@ -1,6 +1,6 @@
 # VietBase
 
-Small Vietnamese embedding model that still works when people type without diacritics. 34 MB, runs on CPU.
+Small Vietnamese embedding model that still works when people type without diacritics. Runs on CPU, 34 MB as INT8.
 
 [Model](https://huggingface.co/TyronNA96/vietbase-embedding-v1) · [Try it in your browser](https://huggingface.co/spaces/TyronNA96/vietbase-demo)
 
@@ -17,7 +17,7 @@ This repo has the search benchmark and the typo generator. Training code is not 
 
 ## Benchmark
 
-488 questions over 3,000 Vietnamese legal documents. Each question has one right document.
+488 questions over 3,000 Vietnamese legal documents. Each question has one document marked as right. 179 of them are vague on purpose (no year or province), so other documents may fit too.
 
 ```bash
 pip install -r requirements.txt
@@ -51,4 +51,4 @@ python typos.py "Đề nghị các phòng ban gửi báo cáo trước ngày 20.
 
 Code, questions and model weights: Apache-2.0. Documents in `data/corpus.parquet` come from [vietnamese-legal-documents](https://huggingface.co/datasets/th1nhng0/vietnamese-legal-documents), CC BY 4.0, split into chunks.
 
-Some abbreviations come from [ViSoLex](https://github.com/HaDung2002/visolex) (MIT).
+Some abbreviations come from [ViSoLex](https://github.com/HaDung2002/visolex), MIT, see `LICENSE-visolex`.
