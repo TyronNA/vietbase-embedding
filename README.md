@@ -25,7 +25,17 @@ python eval.py TyronNA96/vietbase-embedding-v1
 python eval.py intfloat/multilingual-e5-small --query-prefix "query: " --doc-prefix "passage: "
 ```
 
-`data/queries.tsv` has 388 questions that were used during development. `data/queries_heldout.tsv` has 100 that were not. AI drafted the questions and I reviewed them, so they are not real search logs.
+Right document ranked first:
+
+| | VietBase v1 | e5-small |
+|---|---|---|
+| 388 questions | 0.894 | 0.719 |
+| 100 held-back questions | 0.850 | 0.670 |
+| Typed without diacritics (70 of the 388) | 0.871 | 0.129 |
+
+These are the full-precision weights that `eval.py` loads. The chart above is the 34 MB INT8 file, so its numbers differ slightly.
+
+`data/queries.tsv` has 388 questions that were used during development. `data/queries_heldout.tsv` has 100 that were not. AI drafted the questions and I reviewed them (only the doubtful ones in the 100), so they are not real search logs. You can help fix that: try the [demo](https://huggingface.co/spaces/TyronNA96/vietbase-demo) and send in what you typed.
 
 If you train on Vietnamese legal text, leave out the documents listed in `data/corpus.parquet`.
 
